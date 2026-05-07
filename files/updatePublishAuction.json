@@ -1,0 +1,73 @@
+{
+    "baseAuction": {
+        "auctionName": "balam_draft",
+        "auctionTypeId": 2,
+        "serviceTypeId": 1,
+        "limitDate": 90,
+        "isContract": false,
+        "supplierSharing": false,
+        "supplyAreasRelevant": true,
+        "additinalComments": "",
+        "approximateContractPrice": 1000,
+        "contractPeriod": 10,
+        "optionalContractPeriod": 0,
+        "priceRangeId": 1,
+        "lastAuctionSubmittingDate": "{{futureDate}}",
+        "clarifyingQuestionsDate": null,
+        "formalRequirements": "המציע מנהל את פנקסי החשבונות והרשומות שעליו לנהל על פי פקודת מס הכנסה, וחוק מס ערך מוסף, התשל\"ו-1975 (\"חוק מס ערך מוסף\"), או שהוא פטור מלנהלם, והוא מדווח לפקיד השומה על הכנסותיו ומדווח למנהל על עסקאות שמוטל עליהן מס על-פי חוק מס ערך מוסף.",
+        "description": "",
+        "unitId": 74,
+        "AuctionStatusId": 2
+    },
+    "auctionsupplyareas": [],
+    "auctionItems": [
+        {
+            "serviceTypeId": 1,
+            "description": "product",
+            "quantity": 10,
+            "notes": "",
+            "measureTypeId": 1,
+            "otherMeasureDesc": "",
+            "isOptional": false
+        }
+    ],
+    "auctionId": "{{auctionId}}",
+    "priceAndQuality": {
+        "qualityItems": [
+            {
+                "qualityName": "quality item",
+                "qualityDetails": "quality item",
+                "qualityIfDoc": false,
+                "qualityPercent": 100,
+                "qualityDocDesc": ""
+            }
+        ],
+        "selectPrincipleId": 2,
+        "percentQuality": 30
+    },
+    "selectedSuppliers": [
+        "{{supplierId}}"
+    ],
+    "auctionDocuments": [],
+    "allTnaeiSaf": {
+        "tnaeiSafArray": [
+            {
+                "tnaeiSafName": "precondition",
+                "tnaeiSafIfDoc": false,
+                "tnaeiSafDocDesc": ""
+            }
+        ],
+        "needToAddTnaeiSaf": true
+    },
+    "selectedMinSuppliers": [],
+    "auctionExtra": null,
+    "additionalSuppliersInformation": [
+        {
+            "supplierId": "{{supplierId}}",
+            "additionalMobileAreaCodeId": null,
+            "additionalMobileNumber": null,
+            "additionalEmail": null
+        }
+    ],
+    "selectedSuppliersAI": []
+}

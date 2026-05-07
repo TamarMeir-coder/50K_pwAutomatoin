@@ -1,0 +1,59 @@
+{
+    "updateAuction": [
+        {
+            "method": "addAuction",
+            "defaultRole": 10,
+            "overrides": {},
+            "extractions": [
+                {
+                    "saveAs": "auctionId",
+                    "extractKey": "auctionId"
+                }
+            ]
+        }
+    ],
+    "publishAuction": [
+        {
+            "method": "addAuction",
+            "defaultRole": 10,
+            "overrides": {},
+            "extractions": [
+                {
+                    "saveAs": "auctionId",
+                    "extractKey": "auctionId"
+                }
+            ]
+        },
+        {
+            "method": "updateAuction",
+            "defaultRole": 10,
+            "overrides": {},
+            "extractions": []
+        }
+    ],
+    "updatePublishAuction": [
+        {
+            "method": "addAuction",
+            "defaultRole": 10,
+            "overrides": {},
+            "extractions": [
+                {
+                    "saveAs": "auctionId",
+                    "extractKey": "auctionId"
+                }
+            ]
+        },
+        {
+            "method": "updateAuction",
+            "defaultRole": 10,
+            "overrides": {},
+            "extractions": []
+        },
+        {
+            "method": "publishAuction",
+            "defaultRole": 10,
+            "overrides": {},
+            "extractions": []
+        }
+    ]
+}

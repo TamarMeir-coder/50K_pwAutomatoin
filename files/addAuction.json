@@ -1,0 +1,36 @@
+	{
+		"baseAuction": {
+			"auctionName": "balam_draft",
+			"auctionTypeId": 2,
+			"serviceTypeId": 1,
+			"limitDate": 90,
+			"isContract": false,
+			"supplierSharing": false,
+			"supplyAreasRelevant": true,
+			"additinalComments": "",
+			"approximateContractPrice": 1000,
+			"contractPeriod": 10,
+			"optionalContractPeriod": null,
+			"priceRangeId": 1,
+			"lastAuctionSubmittingDate": "{{futureDate}}",
+			"clarifyingQuestionsDate": null,
+			"formalRequirements": "המציע מנהל את פנקסי החשבונות והרשומות שעליו לנהל על פי פקודת מס הכנסה, וחוק מס ערך מוסף, התשל\"ו-1975 (\"חוק מס ערך מוסף\"), או שהוא פטור מלנהלם, והוא מדווח לפקיד השומה על הכנסותיו ומדווח למנהל על עסקאות שמוטל עליהן מס על-פי חוק מס ערך מוסף.",
+			"description": "",
+			"unitId": 74,
+			"AuctionStatusId": 1
+		},
+		"auctionsupplyareas": [],
+		"priceAndQuality": {
+			"qualityItems": [],
+			"selectPrincipleId": 1
+		},
+		"allTnaeiSaf": {
+			"tnaeiSafArray": [],
+			"needToAddTnaeiSaf": false
+		},
+		"auctionExtra": {
+			"auctionId": 0,
+			"minSuppliersReason": ""
+		},
+		"additionalSuppliersInformation": []
+	}

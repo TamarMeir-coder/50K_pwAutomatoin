@@ -1,0 +1,43 @@
+Method for role Changing:
+https://t-blazemeter.g-quickbid.gpa.gov.il/api/Permissions/gpa/Users/AddOrUpdateUser (POST)
+headers:
+{
+	Authorization: 
+Idnum: '999801202'
+}
+payload:
+{
+	"PermissionRoles": [{
+		"rolesId": [5],
+		"officeId": 73,
+		"unitId": 74,
+		"userTZ": Tz_data,
+		"status": "existing"
+	}],
+	"userPermissionIds": [24687],
+	"lastName": lastName_data,
+	"firstName": FirstName_data,
+	"mobileAreaCodeId": 1,
+	"mobileNumber": "0000000",
+	"phoneAreaCodeId": 1,
+	"phoneNumber": "0000000",
+	"tz": TZ_data,
+	"eMail":email_data,"isUnitManager":false,"job":"dynamic","status":true}
+Data:
+Tz_data: "900804980"
+FirstName_data: "גולדי"
+lastName_data: "הון"
+email_data: goldieHawn@puibzg3f.mailosaur.net
+rolesId will be dynamic, and take its value from actionPerRole.xlsx, header role.
+to get the userPermissionId, you should run
+https://t-blazemeter.g-quickbid.gpa.gov.il/api/Permissions/gpa/Users/GetUserAndUnit (GET)
+headers:
+{
+	Authorization: 
+Idnum: '900804980
+}
+
+and find the value in 
+response.body.permissions[0].permissionId
+
+to get the authorization header please follow the instructions in yahalom_tokens.doc
